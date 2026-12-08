@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ahmed &amp; Ruba · Katb Ketab</title>
-<meta name="description" content="You're invited to the Katb Ketab of Ahmed &amp; Ruba, Friday 29 January 2027, Fatma El Sharbatly, Khaled Hall.">
+<meta name="description" content="You're invited to the Katb Ketab of Ahmed &amp; Ruba, Friday 29 January 2027, Mosque Fatma Elsharbatly, Khaled Hall.">
 <meta name="theme-color" content="#ece7e0">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Katb Ketab of Ahmed &amp; Ruba">
-<meta property="og:description" content="Friday 29 January 2027 · 1:30 to 3:30 PM · Fatma El Sharbatly, Khaled Hall">
+<meta property="og:description" content="Friday 29 January 2027 · 1:30 to 3:30 PM · Mosque Fatma Elsharbatly, Khaled Hall">
 <meta property="og:image" content="https://ahmed-ruba.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <link rel="preload" as="image" href="img/paper.webp">
 <link rel="preload" as="image" href="img/sealsh.webp">
 <style>@font-face{font-family:'Gwendolyn';src:url(fonts/Gwendolyn-Regular.woff2) format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'Gwendolyn';src:url(fonts/Gwendolyn-Bold.woff2) format('woff2');font-weight:700;font-display:swap}</style>
-<link rel="preload" as="font" type="font/woff2" href="fonts/Gwendolyn-Regular.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/Gwendolyn-Bold.woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -34,13 +34,17 @@
 :root{color-scheme:light;--ink:#54484f;--soft:#7a6c73;--gold:#8b7d82;--lav:#cfc5d8;--deep:#8e8299;--paper:url(img/paper.webp)}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:#ebe6df}
-body{color:var(--ink);font:18px/1.55 Amiri,Georgia,serif;overflow-x:clip}
+body{color:var(--ink);font:18px/1.7 Amiri,Georgia,serif;overflow-x:clip}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
 #track{position:relative;height:600vh;max-width:480px;margin:0 auto}
+@media (min-width:600px){#track{max-width:min(480px,60svh)}
+body{background:transparent}
+html::before{content:"";position:fixed;inset:-60px;z-index:-1;background:url(img/backdrop.webp) center/cover;filter:blur(22px) saturate(.85);opacity:.6}
+#stage{box-shadow:0 0 0 1px rgba(139,125,130,.18),0 10px 60px rgba(84,70,58,.22)}}
 #stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#ece7e0}
 .bd{position:absolute;inset:-4%;will-change:transform}
 .bd img{width:100%;height:100%;object-fit:cover;animation:drift 26s ease-in-out infinite alternate}
@@ -70,7 +74,7 @@ body{color:var(--ink);font:18px/1.55 Amiri,Georgia,serif;overflow-x:clip}
 .mist{position:absolute;left:50%;bottom:9%;width:26%;height:12%;translate:-50% 0;z-index:12;background:radial-gradient(ellipse at 50% 70%,rgba(255,255,255,.75),transparent 65%);animation:breathe 3.5s ease-in-out infinite alternate;pointer-events:none}
 .petal{position:absolute;top:-6%;will-change:transform;z-index:11;width:12px;height:9px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,#fbf8f3,#d9cfc6);opacity:.8;pointer-events:none;animation:fall linear infinite}
 @keyframes fall{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(18px,28vh) rotate(140deg)}50%{transform:translate(-14px,56vh) rotate(260deg)}75%{transform:translate(16px,84vh) rotate(400deg)}100%{transform:translate(-6px,112vh) rotate(520deg)}}
-#hint{position:absolute;left:0;right:0;bottom:24%;margin:0;text-align:center;z-index:12;font:500 12px Amiri,serif;letter-spacing:.32em;text-transform:uppercase;color:var(--soft)}
+#hint{position:absolute;left:0;right:0;bottom:24%;margin:0;text-align:center;z-index:12;font:700 13px Amiri,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
 #hint span{display:block;animation:shine 2.4s ease-in-out infinite alternate}
 #hint i{display:block;width:9px;height:9px;margin:10px auto 0;border-right:1px solid var(--deep);border-bottom:1px solid var(--deep);transform:rotate(45deg)}
 @keyframes shine{from{opacity:.45}to{opacity:1}}
@@ -114,40 +118,40 @@ body{color:var(--ink);font:18px/1.55 Amiri,Georgia,serif;overflow-x:clip}
 
 <style>
 #card{position:absolute;left:50%;top:0;width:var(--cw,340px);margin-left:calc(var(--cw,340px)/-2);z-index:4;transform-origin:50% 0;will-change:transform}
-#card .paper{position:relative;container-type:inline-size;border:clamp(22px,7.5cqi,30px) solid transparent;border-image:url(img/laceframe.webp) 67 round;background:radial-gradient(ellipse 120% 70% at 50% 40%,rgba(255,254,251,.88),rgba(252,249,243,.75)),var(--paper) 0 0/420px;background-clip:padding-box;background-origin:padding-box;text-align:center;padding:0 10cqi 13cqi}
+#card .paper{position:relative;container-type:inline-size;border:clamp(22px,calc(var(--cw,340px)*.087),30px) solid transparent;border-image:url(img/laceframe.webp) 67 round;background:radial-gradient(ellipse 120% 70% at 50% 40%,rgba(255,254,251,.88),rgba(252,249,243,.75)),var(--paper) 0 0/420px;background-clip:padding-box;background-origin:padding-box;text-align:center;padding:0 calc(var(--cw,340px)*.115) calc(var(--cw,340px)*.15)}
 .paper::before{content:"";position:absolute;inset:9px;border:1px solid #e0d5c6;outline:1px solid #ece4d8;outline-offset:-5px;pointer-events:none}
 .paper>*{position:relative;z-index:1}
 .cover{position:relative;height:var(--ch,470px);display:grid;place-items:center}
 #crest{position:absolute;left:22%;top:50%;width:56%;margin-top:-37.8%;height:auto;will-change:opacity,transform;transform-origin:50% 50%}
 .names{will-change:opacity}
-.kick{margin:0;font:400 clamp(13px,4.2cqi,17px)/1 Amiri,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-h1{margin:5cqi 0 3cqi;font:400 clamp(60px,20cqi,96px)/1 Gwendolyn,cursive;color:var(--gold)}
+.kick{margin:0;font:700 clamp(14px,4.5cqi,18px)/1.2 Amiri,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1{margin:5cqi 0 3cqi;font:700 clamp(60px,20cqi,96px)/1.05 Gwendolyn,cursive;color:var(--gold)}
 h1 .w{display:block;white-space:nowrap}
-h1 .amp{font:400 .7em/1.1 Gwendolyn,cursive;color:var(--gold)}
+h1 .amp{font:700 .7em/1.15 Gwendolyn,cursive;color:var(--gold)}
 .ch{display:inline-block}
 h1 .w{padding:0 .25em;margin:0 -.25em}
-.dt{margin:0;font:400 clamp(13px,4.2cqi,17px)/1 Amiri,serif;letter-spacing:.2em;color:var(--gold)}
+.dt{margin:0;font:700 clamp(14px,4.5cqi,18px)/1.2 Amiri,serif;letter-spacing:.2em;color:var(--gold)}
 .rv{will-change:opacity,transform}
-.ar{margin:3cqi 0 0;font-family:Amiri,serif;direction:rtl;font-size:clamp(16px,5cqi,21px);color:var(--soft);line-height:1.8}
-.ar.cal{font:700 clamp(19px,6.2cqi,27px)/1.8 Amiri,serif;color:var(--gold)}
+.ar{margin:3cqi 0 0;font-family:Amiri,serif;direction:rtl;font-size:clamp(18px,5.6cqi,23px);color:var(--soft);line-height:2}
+.ar.cal{font:700 clamp(19px,6.2cqi,27px)/1.9 Amiri,serif;color:var(--gold)}
 .ar.cal .l1,.ar.cal .l2{display:block;width:max-content;margin:0 auto;white-space:nowrap}
 .kash{display:inline-block;height:.9em;vertical-align:-.7em;overflow:visible;margin:0 -1px}
 .kash path{fill:currentColor}
 .orn{display:block;width:70%;height:auto;margin:10cqi auto}
 .orn.sm{width:46%;margin:5cqi auto 0}
-.sc{margin:0;font:400 clamp(11px,3.3cqi,13px)/1.4 Amiri,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
-.label{margin:0 0 4cqi}
-.lead{margin:3cqi auto 0;max-width:24em;color:var(--soft);font:italic 400 clamp(18px,5.4cqi,22px)/1.5 Amiri,serif}
-.month{margin:0 0 3cqi;font:400 clamp(40px,13cqi,58px)/1.15 Gwendolyn,cursive;color:var(--gold)}
-.date{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:5cqi}
-.date .sc{border-block:1px solid #e0d5c6;padding:2.6cqi 0}
-.num{font:400 clamp(60px,21cqi,90px)/.9 Amiri,serif;color:var(--gold)}
-.big{margin:0;font:400 clamp(23px,7.2cqi,31px)/1.3 Amiri,serif;letter-spacing:.02em;color:var(--ink)}
-.big i{font-style:italic;color:var(--soft);font-size:.78em}
-.sub{margin:2cqi 0 0;font:italic 400 clamp(17px,5cqi,21px)/1.4 Amiri,serif;color:var(--soft)}
+.sc{margin:0;font:400 clamp(13px,4cqi,15px)/1.6 Amiri,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.label{margin:0 0 4cqi;font-weight:700;color:var(--gold)}
+.lead{margin:3cqi auto 0;max-width:24em;color:var(--soft);font:italic 400 clamp(19px,5.9cqi,24px)/1.65 Amiri,serif}
+.month{margin:0 0 3cqi;font:700 clamp(44px,14cqi,62px)/1.2 Gwendolyn,cursive;color:var(--gold)}
+.date{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:3cqi}
+.date .sc{border-block:1px solid #e0d5c6;padding:2.6cqi 0;font-size:clamp(12px,3.6cqi,14px);letter-spacing:.18em}
+.num{font:700 clamp(60px,21cqi,90px)/.95 Amiri,serif;color:var(--gold)}
+.big{margin:0;font:700 clamp(24px,7.6cqi,32px)/1.4 Amiri,serif;letter-spacing:.02em;color:var(--ink)}
+.big i{font-style:italic;font-weight:400;color:var(--soft);font-size:.78em}
+.sub{margin:2cqi 0 0;font:italic 400 clamp(18px,5.5cqi,23px)/1.55 Amiri,serif;color:var(--soft)}
 .n{white-space:nowrap}
 .lnks{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:6cqi}
-.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,260px);min-height:52px;padding:0 16px;border:1px solid var(--gold);color:var(--gold);background:rgba(255,253,249,.7);text-decoration:none;white-space:nowrap;font:700 11.5px Amiri,serif;letter-spacing:.14em;text-transform:uppercase}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,260px);min-height:52px;padding:0 16px;border:1px solid var(--gold);color:var(--gold);background:rgba(255,253,249,.7);text-decoration:none;white-space:nowrap;font:700 12.5px Amiri,serif;letter-spacing:.12em;text-transform:uppercase}
 .btn::before{content:"";position:absolute;inset:4px;border:1px solid rgba(139,125,130,.45);pointer-events:none}
 .btn::after{content:"";position:absolute;left:50%;top:-4px;width:7px;height:7px;translate:-50% 0;rotate:45deg;background:#fffdf9;border:1px solid var(--gold)}
 .btn.pri{background:var(--gold);color:#fffdf9}
@@ -161,10 +165,10 @@ h1 .w{padding:0 .25em;margin:0 -.25em}
 .count{display:flex;justify-content:center}
 .count div{flex:1;max-width:30cqi;padding:1cqi 0}
 .count div+div{border-left:1px solid #e0d5c6}
-.count b{display:block;font:400 clamp(30px,11cqi,46px)/1 Amiri,serif;color:var(--gold);font-variant-numeric:lining-nums tabular-nums}
-.count span{display:block;margin-top:2cqi;font:400 9px Amiri,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
-.note{margin:0 auto;font:italic 400 clamp(19px,5.6cqi,24px)/1.45 Amiri,serif;color:var(--soft)}
-.sign{margin:4cqi 0 0;font:400 clamp(34px,11cqi,48px)/1.2 Gwendolyn,cursive;color:var(--gold)}
+.count b{display:block;font:700 clamp(32px,12cqi,48px)/1.05 Amiri,serif;color:var(--gold);font-variant-numeric:lining-nums tabular-nums}
+.count span{display:block;margin-top:2cqi;font:400 11px Amiri,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.note{margin:0 auto;font:italic 400 clamp(20px,6.2cqi,26px)/1.6 Amiri,serif;color:var(--soft)}
+.sign{margin:4cqi 0 0;white-space:nowrap;font:700 clamp(32px,10.5cqi,46px)/1.25 Gwendolyn,cursive;color:var(--gold)}
 .endseal{display:block;width:24cqi;height:auto;margin:7cqi auto 0;filter:drop-shadow(0 3px 4px rgba(84,70,58,.25))}
 .gar{display:block;width:84%;height:auto;margin:6cqi auto 0;opacity:.92}
 </style>
@@ -198,10 +202,10 @@ h1 .w{padding:0 .25em;margin:0 -.25em}
 <svg class="orn rv" viewBox="0 0 240 30" aria-hidden="true"><use href="#flour"/></svg>
 <section class="rv" aria-label="Venue">
 <p class="sc label">Venue</p>
-<p class="big">Fatma El Sharbatly</p>
+<p class="big">Fatma Elsharbatly Mosque</p>
 <p class="sub">Khaled Hall</p>
-<p class="ar" lang="ar">فاطمة الشربتلي · قاعة خالد</p>
-<div class="lnks"><a class="btn pri" href="https://maps.app.goo.gl/CCWQ1KkuYGo1V4ay5?g_st=ic" target="_blank" rel="noopener"><i class="l"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>View location<i class="r"></i></a><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ahmed+%26+Ruba%27s+Katb+Ketab&amp;dates=20270129T113000Z/20270129T133000Z&amp;location=Fatma+El+Sharbatly+-+Khaled+Hall" target="_blank" rel="noopener"><i class="l"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/><path d="M12 13.2l.9 1.8 2 .3-1.4 1.4.3 2-1.8-.9-1.8.9.3-2-1.4-1.4 2-.3z" fill="currentColor" stroke="none"/></svg>Add to calendar<i class="r"></i></a></div>
+<p class="ar" lang="ar"><span class="n">مسجد فاطمة الشربتلي</span> · <span class="n">قاعة خالد</span></p>
+<div class="lnks"><a class="btn pri" href="https://maps.app.goo.gl/CCWQ1KkuYGo1V4ay5?g_st=ic" target="_blank" rel="noopener"><i class="l"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>View location<i class="r"></i></a><a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ahmed+%26+Ruba%27s+Katb+Ketab&amp;dates=20270129T113000Z/20270129T133000Z&amp;location=Mosque+Fatma+Elsharbatly+-+Khaled+Hall" target="_blank" rel="noopener"><i class="l"></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="1.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/><path d="M12 13.2l.9 1.8 2 .3-1.4 1.4.3 2-1.8-.9-1.8.9.3-2-1.4-1.4 2-.3z" fill="currentColor" stroke="none"/></svg>Add to calendar<i class="r"></i></a></div>
 </section>
 <svg class="orn rv" viewBox="0 0 240 30" aria-hidden="true"><use href="#flour"/></svg>
 <section class="rv" aria-label="Countdown">
@@ -307,7 +311,7 @@ function frame(s){
   const k=clamp(t5*2.2);set(crest,'opacity',(1-k).toFixed(3));set(crest,'filter',k>0&&k<1?`blur(${f(k*8)}px)`:'none');set(crest,'transform',`scale(${(1+k*.12).toFixed(3)})`);
   const n=chars.length;
   chars.forEach((c,i)=>{const q=clamp(t5*2.4-.5-(i/n)*.9);set(c,'opacity',q.toFixed(3));set(c,'filter',q>0&&q<1?`blur(${f((1-q)*6)}px)`:'none');set(c,'transform',q<1?`translate3d(0,${f((1-q)*8)}px,0)`:'none')})}
- rvs.forEach((el,i)=>{const y=ty+rvTop[i];const q=sc>0?clamp((V*.86-y)/(V*.22)):0;set(el,'opacity',q.toFixed(3));set(el,'transform',q<1?`translate3d(0,${f((1-q)*18)}px,0)`:'none')});
+ rvs.forEach((el,i)=>{const y=ty+rvTop[i];const q=sc>0?clamp((V*.8-y)/(V*.2)):0;set(el,'opacity',q.toFixed(3));set(el,'transform',q<1?`translate3d(0,${f((1-q)*18)}px,0)`:'none')});
  set(hint,'opacity',(1-clamp(s/(V*.12))).toFixed(3));
 }
 let target=0,cur=0,running=false;
